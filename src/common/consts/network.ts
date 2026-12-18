@@ -18,8 +18,9 @@ export const isHgtpNetwork = (network: any): network is HgtpNetwork =>
 export const NetworkEpochInSeconds = 65;
 
 export const DelegatedStakeNetworkLockHours: Record<HgtpNetwork, number> = {
-  [HgtpNetwork.MAINNET]: 21 * 24, // 21 Days
+  // A withdrawal is released one epoch after it is accepted.
+  [HgtpNetwork.MAINNET]: NetworkEpochInSeconds / 3600, // 1 epoch
   [HgtpNetwork.INTEGRATIONNET]: 1 * 24, // 1 Day
   [HgtpNetwork.TESTNET]: 1, // 1 Hour
-  [HgtpNetwork.MAINNET_1]: 21 * 24, // 21 Days
+  [HgtpNetwork.MAINNET_1]: NetworkEpochInSeconds / 3600, // 1 epoch
 };
