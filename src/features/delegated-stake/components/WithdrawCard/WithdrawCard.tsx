@@ -92,11 +92,11 @@ export const DelegatedStakeWithdrawCard_WithdrawCard = ({
             <div className="card flex items-center gap-2.5 p-3">
               <WarningIcon className="size-5 text-ltx-gold-600 shrink-0" />
               <span className="text-xs text-gray-600">
-                Unstaking will have a{" "}
+                Your DAG becomes available to use about{" "}
                 {dayjs
                   .duration(DelegatedStakeNetworkLockHours[network], "hours")
                   .humanize()}{" "}
-                unwinding period until your DAG will become available to use.
+                after you unstake.
               </span>
             </div>
           </div>
